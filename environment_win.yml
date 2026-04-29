@@ -1,0 +1,13 @@
+name: model
+channels:
+  - conda-forge
+  - nvidia
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pandas
+      - scikit-learn
+      - streamlit
+      - joblib
